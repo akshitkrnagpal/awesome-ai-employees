@@ -7,7 +7,7 @@ Curated list of companies selling **AI employees**, **digital workers**, **role-
 The focus is on products that are positioned as doing a recurring job or business function, not merely providing a generic chatbot, model API, or one-off AI feature.
 
 Last updated: 2026-10-20\
-Companies tracked: 134\
+Companies tracked: 135\
 Categories: 14
 
 ## Curation Criteria
@@ -57,7 +57,7 @@ Suggestions are welcome through GitHub issues or pull requests. See [CONTRIBUTIN
 ## Domain Counts
 
 - Horizontal AI workforce and automation platforms: 19
-- Sales, SDR, and revenue agents: 15
+- Sales, SDR, and revenue agents: 16
 - Marketing, growth, and AI CMO agents: 14
 - Customer support, CX, and ecommerce agents: 17
 - Recruiting and HR agents: 7
@@ -71,7 +71,7 @@ Suggestions are welcome through GitHub issues or pull requests. See [CONTRIBUTIN
 - Insurance operations agents: 3
 - Procurement and supplier operations agents: 3
 
-Total: 134
+Total: 135
 
 ## Horizontal AI workforce and automation platforms
 
@@ -116,166 +116,167 @@ Total: 134
 | 32 | <img src="assets/company-icons/amplemarket.png" width="18" height="18" align="texttop" alt=""> Amplemarket | Duo, AI sales agents for buying signals, prospect research, and multichannel outreach. | https://www.amplemarket.com/duo |
 | 33 | <img src="assets/company-icons/bardeen.svg" width="18" height="18" align="texttop" alt=""> Bardeen | AI sales prospecting agents for web scraping, lead sourcing, qualification, and contact enrichment. | https://www.bardeen.ai/ |
 | 34 | <img src="assets/company-icons/structurely.png" width="18" height="18" align="texttop" alt=""> Structurely / 21X | AI agents for inbound and outbound customer conversations, lead qualification, follow-up, and appointment booking across industries. | https://www.structurely.com/use-cases |
+| 35 | MimikFlow | AI SDR that finds hot leads from buying signals, post engagers and profile visitors, follows up across LinkedIn, email and WhatsApp, and books meetings with an AI setter. | https://mimikflow.com/ |
 
 ## Marketing, growth, and AI CMO agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 35 | <img src="assets/company-icons/the-ai-cmo.png" width="18" height="18" align="texttop" alt=""> The AI CMO | Autonomous marketing agent for strategy, content, publishing, and analytics. | https://theaicmo.com/ |
-| 36 | <img src="assets/company-icons/finsi.png" width="18" height="18" align="texttop" alt=""> Finsi | AI CMO for ecommerce brands, focused on growth priorities and campaign execution. | https://www.finsi.ai/ |
-| 37 | <img src="assets/company-icons/tixi.png" width="18" height="18" align="texttop" alt=""> Tixi | AI marketing teammates with human operators for campaign execution and ongoing growth workflows. | https://www.tixi.ai/ |
-| 38 | <img src="assets/company-icons/maesto.png" width="18" height="18" align="texttop" alt=""> Maesto | Autonomous marketing agents for B2C campaign planning, launch, and optimization. | https://maesto.ai/ |
-| 39 | Prago | Autonomous marketing agent that executes SEO, paid ads, social, content, and PR. | https://prago.io/ |
-| 40 | Autom | AI marketing agent for social content, ad creatives, campaigns, and brand growth. | https://useautom.ai/ |
-| 41 | <img src="assets/company-icons/jasper.png" width="18" height="18" align="texttop" alt=""> Jasper | Marketing AI agents that act as brand-aware marketing teammates. | https://www.jasper.ai/agents |
-| 42 | <img src="assets/company-icons/copy-ai.png" width="18" height="18" align="texttop" alt=""> Copy.ai | Fullcast-owned GTM AI platform with agentic workflows for sales, marketing, and revenue operations. | https://www.copy.ai/ |
-| 43 | <img src="assets/company-icons/airops.png" width="18" height="18" align="texttop" alt=""> AirOps | AI agents and workflows for SEO, content, and growth operations. | https://www.airops.com/ |
-| 44 | <img src="assets/company-icons/omneky.png" width="18" height="18" align="texttop" alt=""> Omneky | AI agents for ad creative generation, testing, and campaign optimization. | https://www.omneky.com/ |
-| 45 | <img src="assets/company-icons/teamday.png" width="18" height="18" align="texttop" alt=""> Teamday | AI marketing team: an AI CMO sets one measurable goal and runs writer, SEO, and analytics agents; you approve every draft. | https://www.teamday.ai/ai-employees |
-| 46 | <img src="assets/company-icons/hightouch.ico" width="18" height="18" align="texttop" alt=""> Hightouch | AI marketing agents for campaign planning, creative production, execution, and optimization. | https://hightouch.com/platform/agentic-marketing-platform |
-| 47 | <img src="assets/company-icons/typeface.ico" width="18" height="18" align="texttop" alt=""> Typeface | Marketing AI agents that plan, produce, review, and iterate on brand-aware campaigns. | https://www.typeface.ai/ |
-| 48 | <img src="assets/company-icons/pulse.png" width="18" height="18" align="texttop" alt=""> Pulse | AI research moderator that conducts customer interviews and asks follow-up questions from a research brief. | https://pulsecorp.co/product/ai-moderation/ |
+| 36 | <img src="assets/company-icons/the-ai-cmo.png" width="18" height="18" align="texttop" alt=""> The AI CMO | Autonomous marketing agent for strategy, content, publishing, and analytics. | https://theaicmo.com/ |
+| 37 | <img src="assets/company-icons/finsi.png" width="18" height="18" align="texttop" alt=""> Finsi | AI CMO for ecommerce brands, focused on growth priorities and campaign execution. | https://www.finsi.ai/ |
+| 38 | <img src="assets/company-icons/tixi.png" width="18" height="18" align="texttop" alt=""> Tixi | AI marketing teammates with human operators for campaign execution and ongoing growth workflows. | https://www.tixi.ai/ |
+| 39 | <img src="assets/company-icons/maesto.png" width="18" height="18" align="texttop" alt=""> Maesto | Autonomous marketing agents for B2C campaign planning, launch, and optimization. | https://maesto.ai/ |
+| 40 | Prago | Autonomous marketing agent that executes SEO, paid ads, social, content, and PR. | https://prago.io/ |
+| 41 | Autom | AI marketing agent for social content, ad creatives, campaigns, and brand growth. | https://useautom.ai/ |
+| 42 | <img src="assets/company-icons/jasper.png" width="18" height="18" align="texttop" alt=""> Jasper | Marketing AI agents that act as brand-aware marketing teammates. | https://www.jasper.ai/agents |
+| 43 | <img src="assets/company-icons/copy-ai.png" width="18" height="18" align="texttop" alt=""> Copy.ai | Fullcast-owned GTM AI platform with agentic workflows for sales, marketing, and revenue operations. | https://www.copy.ai/ |
+| 44 | <img src="assets/company-icons/airops.png" width="18" height="18" align="texttop" alt=""> AirOps | AI agents and workflows for SEO, content, and growth operations. | https://www.airops.com/ |
+| 45 | <img src="assets/company-icons/omneky.png" width="18" height="18" align="texttop" alt=""> Omneky | AI agents for ad creative generation, testing, and campaign optimization. | https://www.omneky.com/ |
+| 46 | <img src="assets/company-icons/teamday.png" width="18" height="18" align="texttop" alt=""> Teamday | AI marketing team: an AI CMO sets one measurable goal and runs writer, SEO, and analytics agents; you approve every draft. | https://www.teamday.ai/ai-employees |
+| 47 | <img src="assets/company-icons/hightouch.ico" width="18" height="18" align="texttop" alt=""> Hightouch | AI marketing agents for campaign planning, creative production, execution, and optimization. | https://hightouch.com/platform/agentic-marketing-platform |
+| 48 | <img src="assets/company-icons/typeface.ico" width="18" height="18" align="texttop" alt=""> Typeface | Marketing AI agents that plan, produce, review, and iterate on brand-aware campaigns. | https://www.typeface.ai/ |
+| 49 | <img src="assets/company-icons/pulse.png" width="18" height="18" align="texttop" alt=""> Pulse | AI research moderator that conducts customer interviews and asks follow-up questions from a research brief. | https://pulsecorp.co/product/ai-moderation/ |
 
 ## Customer support, CX, and ecommerce agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 49 | <img src="assets/company-icons/sierra.png" width="18" height="18" align="texttop" alt=""> Sierra | AI agents for customer experience across chat, SMS, email, voice, and more. | https://sierra.ai/ |
-| 50 | <img src="assets/company-icons/decagon.png" width="18" height="18" align="texttop" alt=""> Decagon | AI customer concierge agents for chat, email, and voice workflows. | https://decagon.ai/ |
-| 51 | Ada | AI customer service agents that autonomously resolve support conversations. | https://www.ada.cx/ |
-| 52 | <img src="assets/company-icons/intercom.png" width="18" height="18" align="texttop" alt=""> Intercom | Fin, Intercom's AI customer agent for service, sales, and ecommerce conversations. | https://fin.ai/ |
-| 53 | <img src="assets/company-icons/zendesk.png" width="18" height="18" align="texttop" alt=""> Zendesk | AI agents for automated customer service resolution inside Zendesk. | https://www.zendesk.com/service/ai/ai-agents/ |
-| 54 | <img src="assets/company-icons/forethought.png" width="18" height="18" align="texttop" alt=""> Forethought | Zendesk-owned customer support agents for automated resolution, classification, and copilot workflows. | https://forethought.ai/ |
-| 55 | <img src="assets/company-icons/maven-agi.png" width="18" height="18" align="texttop" alt=""> Maven AGI | Enterprise AI agent platform for support and customer experience. | https://www.mavenagi.com/ |
-| 56 | <img src="assets/company-icons/parloa.png" width="18" height="18" align="texttop" alt=""> Parloa | AI agents for contact-center voice and chat automation. | https://www.parloa.com/ |
-| 57 | <img src="assets/company-icons/polyai.png" width="18" height="18" align="texttop" alt=""> PolyAI | Voice AI agents for enterprise customer service calls. | https://poly.ai/ |
-| 58 | <img src="assets/company-icons/cognigy.png" width="18" height="18" align="texttop" alt=""> Cognigy | NiCE Cognigy, AI agents for enterprise contact centers and customer service automation. | https://www.cognigy.com/ |
-| 59 | <img src="assets/company-icons/kore-ai.png" width="18" height="18" align="texttop" alt=""> Kore.ai | AI agents and virtual assistants for customer and employee service. | https://kore.ai/ |
-| 60 | <img src="assets/company-icons/yellow-ai.png" width="18" height="18" align="texttop" alt=""> Yellow.ai | AI agents for customer service, employee service, and contact-center automation. | https://yellow.ai/ |
-| 61 | <img src="assets/company-icons/gorgias.png" width="18" height="18" align="texttop" alt=""> Gorgias | AI Agent for ecommerce customer support automation. | https://www.gorgias.com/ai-agent |
-| 62 | <img src="assets/company-icons/siena-ai.png" width="18" height="18" align="texttop" alt=""> Siena AI | Autonomous customer service agents for commerce brands. | https://www.siena.cx/ |
-| 63 | <img src="assets/company-icons/workforce-wave.ico" width="18" height="18" align="texttop" alt=""> Workforce Wave | AI voice receptionist that answers inbound calls 24/7, books appointments, and captures leads for small and mid-sized businesses. | https://www.workforcewave.com/ |
-| 64 | <img src="assets/company-icons/crescendo.png" width="18" height="18" align="texttop" alt=""> Crescendo | Concierge, an AI resolution agent for customer service across voice and digital channels. | https://www.crescendo.ai/agents/concierge |
-| 65 | <img src="assets/company-icons/dixa.png" width="18" height="18" align="texttop" alt=""> Dixa | Mim, an AI customer service agent for orders, refunds, returns, and support workflows. | https://www.dixa.com/ai-agent |
+| 50 | <img src="assets/company-icons/sierra.png" width="18" height="18" align="texttop" alt=""> Sierra | AI agents for customer experience across chat, SMS, email, voice, and more. | https://sierra.ai/ |
+| 51 | <img src="assets/company-icons/decagon.png" width="18" height="18" align="texttop" alt=""> Decagon | AI customer concierge agents for chat, email, and voice workflows. | https://decagon.ai/ |
+| 52 | Ada | AI customer service agents that autonomously resolve support conversations. | https://www.ada.cx/ |
+| 53 | <img src="assets/company-icons/intercom.png" width="18" height="18" align="texttop" alt=""> Intercom | Fin, Intercom's AI customer agent for service, sales, and ecommerce conversations. | https://fin.ai/ |
+| 54 | <img src="assets/company-icons/zendesk.png" width="18" height="18" align="texttop" alt=""> Zendesk | AI agents for automated customer service resolution inside Zendesk. | https://www.zendesk.com/service/ai/ai-agents/ |
+| 55 | <img src="assets/company-icons/forethought.png" width="18" height="18" align="texttop" alt=""> Forethought | Zendesk-owned customer support agents for automated resolution, classification, and copilot workflows. | https://forethought.ai/ |
+| 56 | <img src="assets/company-icons/maven-agi.png" width="18" height="18" align="texttop" alt=""> Maven AGI | Enterprise AI agent platform for support and customer experience. | https://www.mavenagi.com/ |
+| 57 | <img src="assets/company-icons/parloa.png" width="18" height="18" align="texttop" alt=""> Parloa | AI agents for contact-center voice and chat automation. | https://www.parloa.com/ |
+| 58 | <img src="assets/company-icons/polyai.png" width="18" height="18" align="texttop" alt=""> PolyAI | Voice AI agents for enterprise customer service calls. | https://poly.ai/ |
+| 59 | <img src="assets/company-icons/cognigy.png" width="18" height="18" align="texttop" alt=""> Cognigy | NiCE Cognigy, AI agents for enterprise contact centers and customer service automation. | https://www.cognigy.com/ |
+| 60 | <img src="assets/company-icons/kore-ai.png" width="18" height="18" align="texttop" alt=""> Kore.ai | AI agents and virtual assistants for customer and employee service. | https://kore.ai/ |
+| 61 | <img src="assets/company-icons/yellow-ai.png" width="18" height="18" align="texttop" alt=""> Yellow.ai | AI agents for customer service, employee service, and contact-center automation. | https://yellow.ai/ |
+| 62 | <img src="assets/company-icons/gorgias.png" width="18" height="18" align="texttop" alt=""> Gorgias | AI Agent for ecommerce customer support automation. | https://www.gorgias.com/ai-agent |
+| 63 | <img src="assets/company-icons/siena-ai.png" width="18" height="18" align="texttop" alt=""> Siena AI | Autonomous customer service agents for commerce brands. | https://www.siena.cx/ |
+| 64 | <img src="assets/company-icons/workforce-wave.ico" width="18" height="18" align="texttop" alt=""> Workforce Wave | AI voice receptionist that answers inbound calls 24/7, books appointments, and captures leads for small and mid-sized businesses. | https://www.workforcewave.com/ |
+| 65 | <img src="assets/company-icons/crescendo.png" width="18" height="18" align="texttop" alt=""> Crescendo | Concierge, an AI resolution agent for customer service across voice and digital channels. | https://www.crescendo.ai/agents/concierge |
+| 66 | <img src="assets/company-icons/dixa.png" width="18" height="18" align="texttop" alt=""> Dixa | Mim, an AI customer service agent for orders, refunds, returns, and support workflows. | https://www.dixa.com/ai-agent |
 
 ## Recruiting and HR agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 66 | <img src="assets/company-icons/converzai.webp" width="18" height="18" align="texttop" alt=""> ConverzAI | AI recruiter and conversational recruiting automation. | https://www.converzai.com/ |
-| 67 | <img src="assets/company-icons/paradox.png" width="18" height="18" align="texttop" alt=""> Paradox | Workday-owned candidate experience agent for conversational screening, scheduling, and high-volume hiring workflows. | https://www.paradox.ai/ |
-| 68 | <img src="assets/company-icons/placewise-ai.png" width="18" height="18" align="texttop" alt=""> Placewise AI | Autonomous AI recruiter for screening and first-round hiring workflows. | https://www.placewise.ai/ |
-| 69 | <img src="assets/company-icons/aitento.png" width="18" height="18" align="texttop" alt=""> AiTento | AyeBo, a multi-agent AI recruiter for sourcing, screening, and hiring orchestration. | https://aitento.com/ |
-| 70 | <img src="assets/company-icons/fountain.png" width="18" height="18" align="texttop" alt=""> Fountain | AI Recruiter for frontline and high-volume hiring. | https://www.fountain.com/airecruiter |
-| 71 | <img src="assets/company-icons/alex.png" width="18" height="18" align="texttop" alt=""> Alex | AI recruiter for resume screening, first-round interviews, candidate outreach, and scheduling. | https://www.alex.com/ |
-| 72 | <img src="assets/company-icons/juicebox.png" width="18" height="18" align="texttop" alt=""> Juicebox | AI recruiting agents for candidate sourcing, evaluation, and personalized outreach. | https://juicebox.ai/agents |
+| 67 | <img src="assets/company-icons/converzai.webp" width="18" height="18" align="texttop" alt=""> ConverzAI | AI recruiter and conversational recruiting automation. | https://www.converzai.com/ |
+| 68 | <img src="assets/company-icons/paradox.png" width="18" height="18" align="texttop" alt=""> Paradox | Workday-owned candidate experience agent for conversational screening, scheduling, and high-volume hiring workflows. | https://www.paradox.ai/ |
+| 69 | <img src="assets/company-icons/placewise-ai.png" width="18" height="18" align="texttop" alt=""> Placewise AI | Autonomous AI recruiter for screening and first-round hiring workflows. | https://www.placewise.ai/ |
+| 70 | <img src="assets/company-icons/aitento.png" width="18" height="18" align="texttop" alt=""> AiTento | AyeBo, a multi-agent AI recruiter for sourcing, screening, and hiring orchestration. | https://aitento.com/ |
+| 71 | <img src="assets/company-icons/fountain.png" width="18" height="18" align="texttop" alt=""> Fountain | AI Recruiter for frontline and high-volume hiring. | https://www.fountain.com/airecruiter |
+| 72 | <img src="assets/company-icons/alex.png" width="18" height="18" align="texttop" alt=""> Alex | AI recruiter for resume screening, first-round interviews, candidate outreach, and scheduling. | https://www.alex.com/ |
+| 73 | <img src="assets/company-icons/juicebox.png" width="18" height="18" align="texttop" alt=""> Juicebox | AI recruiting agents for candidate sourcing, evaluation, and personalized outreach. | https://juicebox.ai/agents |
 
 ## Finance, accounting, and back-office agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 73 | <img src="assets/company-icons/basis.png" width="18" height="18" align="texttop" alt=""> Basis | AI agents for accounting firms across close, tax, and audit workflows; demo and waitlist access. | https://www.getbasis.ai/ |
-| 74 | <img src="assets/company-icons/numeric.png" width="18" height="18" align="texttop" alt=""> Numeric | Accounting AI for close management, variance analysis, and accounting workflows. | https://www.numeric.io/ |
-| 75 | <img src="assets/company-icons/vic-ai.svg" width="18" height="18" align="texttop" alt=""> Vic.ai | Agentic finance partners and autonomous accounts payable workflows. | https://www.vic.ai/ |
-| 76 | <img src="assets/company-icons/auditoria.png" width="18" height="18" align="texttop" alt=""> Auditoria | AI-enabled finance agents for AR, AP, collections, and finance operations. | https://www.auditoria.ai/ |
-| 77 | <img src="assets/company-icons/digits.png" width="18" height="18" align="texttop" alt=""> Digits | AI accounting agents built on an autonomous general ledger. | https://digits.com/ |
-| 78 | <img src="assets/company-icons/nominal.png" width="18" height="18" align="texttop" alt=""> Nominal | Agentic AI platform that runs accounting workflows. | https://nominal.so/ |
-| 79 | <img src="assets/company-icons/ledgent-ai.ico" width="18" height="18" align="texttop" alt=""> Ledgent AI | Autonomous finance agents for AP, AR, close, and finance operations. | https://www.ledgent.ai/ |
-| 80 | <img src="assets/company-icons/procindex.png" width="18" height="18" align="texttop" alt=""> ProcIndex | AI accounting team for AP, AR, reconciliation, close, and vendor workflows. | https://procindex.com/ |
-| 81 | <img src="assets/company-icons/synthetic.png" width="18" height="18" align="texttop" alt=""> Synthetic | AI bookkeeping agent for startup accounting workflows; waitlist access. | https://synthetic.ai/ |
-| 82 | <img src="assets/company-icons/campfire.png" width="18" height="18" align="texttop" alt=""> Campfire | Ember, AI accounting teammates for reconciliation, AP, AR, accruals, and close preparation. | https://campfire.ai/ember |
-| 83 | <img src="assets/company-icons/rillet.png" width="18" height="18" align="texttop" alt=""> Rillet | Aura, accounting AI agents for recurring ledger, reconciliation, and close workflows. | https://www.rillet.com/product/aura-ai |
+| 74 | <img src="assets/company-icons/basis.png" width="18" height="18" align="texttop" alt=""> Basis | AI agents for accounting firms across close, tax, and audit workflows; demo and waitlist access. | https://www.getbasis.ai/ |
+| 75 | <img src="assets/company-icons/numeric.png" width="18" height="18" align="texttop" alt=""> Numeric | Accounting AI for close management, variance analysis, and accounting workflows. | https://www.numeric.io/ |
+| 76 | <img src="assets/company-icons/vic-ai.svg" width="18" height="18" align="texttop" alt=""> Vic.ai | Agentic finance partners and autonomous accounts payable workflows. | https://www.vic.ai/ |
+| 77 | <img src="assets/company-icons/auditoria.png" width="18" height="18" align="texttop" alt=""> Auditoria | AI-enabled finance agents for AR, AP, collections, and finance operations. | https://www.auditoria.ai/ |
+| 78 | <img src="assets/company-icons/digits.png" width="18" height="18" align="texttop" alt=""> Digits | AI accounting agents built on an autonomous general ledger. | https://digits.com/ |
+| 79 | <img src="assets/company-icons/nominal.png" width="18" height="18" align="texttop" alt=""> Nominal | Agentic AI platform that runs accounting workflows. | https://nominal.so/ |
+| 80 | <img src="assets/company-icons/ledgent-ai.ico" width="18" height="18" align="texttop" alt=""> Ledgent AI | Autonomous finance agents for AP, AR, close, and finance operations. | https://www.ledgent.ai/ |
+| 81 | <img src="assets/company-icons/procindex.png" width="18" height="18" align="texttop" alt=""> ProcIndex | AI accounting team for AP, AR, reconciliation, close, and vendor workflows. | https://procindex.com/ |
+| 82 | <img src="assets/company-icons/synthetic.png" width="18" height="18" align="texttop" alt=""> Synthetic | AI bookkeeping agent for startup accounting workflows; waitlist access. | https://synthetic.ai/ |
+| 83 | <img src="assets/company-icons/campfire.png" width="18" height="18" align="texttop" alt=""> Campfire | Ember, AI accounting teammates for reconciliation, AP, AR, accruals, and close preparation. | https://campfire.ai/ember |
+| 84 | <img src="assets/company-icons/rillet.png" width="18" height="18" align="texttop" alt=""> Rillet | Aura, accounting AI agents for recurring ledger, reconciliation, and close workflows. | https://www.rillet.com/product/aura-ai |
 
 ## Legal and compliance agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 84 | <img src="assets/company-icons/harvey.png" width="18" height="18" align="texttop" alt=""> Harvey | Legal AI agents for research, drafting, analysis, and practice-specific workflows. | https://www.harvey.ai/platform/agents |
-| 85 | <img src="assets/company-icons/legora.png" width="18" height="18" align="texttop" alt=""> Legora | Collaborative legal AI platform with agentic workflows for lawyers. | https://legora.com/ |
-| 86 | <img src="assets/company-icons/spellbook.png" width="18" height="18" align="texttop" alt=""> Spellbook | Legal AI agent for contract drafting, redlining, and multi-document review. | https://spellbook.com/ |
-| 87 | Robin AI | Contract AI assistant for legal teams and contract review workflows. | https://www.robinai.com/ |
-| 88 | <img src="assets/company-icons/thomson-reuters.png" width="18" height="18" align="texttop" alt=""> Thomson Reuters | CoCounsel Legal, AI for legal research, drafting, review, and professional workflows. | https://legal.thomsonreuters.com/en/products/cocounsel-legal |
-| 89 | <img src="assets/company-icons/lexisnexis.png" width="18" height="18" align="texttop" alt=""> LexisNexis | Lexis+ with Protégé, legal AI for research, drafting, analysis, and agentic workflows. | https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page |
-| 90 | <img src="assets/company-icons/luminance.png" width="18" height="18" align="texttop" alt=""> Luminance | Legal AI agents for contract review, negotiation, and legal process automation. | https://www.luminance.com/ |
-| 91 | <img src="assets/company-icons/workday.ico" width="18" height="18" align="texttop" alt=""> Workday | Contracts Agent (formerly Evisort) for contract review, negotiation, and lifecycle management. | https://www.workday.com/en-us/ai-agents/finance/contracts.html |
-| 92 | <img src="assets/company-icons/ironclad.png" width="18" height="18" align="texttop" alt=""> Ironclad | AI-powered contract lifecycle management and legal workflow automation. | https://ironcladapp.com/ |
-| 93 | <img src="assets/company-icons/norm-ai.png" width="18" height="18" align="texttop" alt=""> Norm Ai | Legal and compliance AI agents that encode laws, policies, and regulatory judgment. | https://www.norm.ai/ |
-| 94 | <img src="assets/company-icons/eudia.png" width="18" height="18" align="texttop" alt=""> Eudia | Legal AI agents for research, review, analysis, and drafting against institutional standards. | https://www.eudia.com/platform/agents |
-| 95 | <img src="assets/company-icons/eve.png" width="18" height="18" align="texttop" alt=""> Eve | AI legal teammates for plaintiff case monitoring, records review, demand letters, and discovery. | https://www.eve.legal/use-cases/ai-agents-for-plaintiff-law |
+| 85 | <img src="assets/company-icons/harvey.png" width="18" height="18" align="texttop" alt=""> Harvey | Legal AI agents for research, drafting, analysis, and practice-specific workflows. | https://www.harvey.ai/platform/agents |
+| 86 | <img src="assets/company-icons/legora.png" width="18" height="18" align="texttop" alt=""> Legora | Collaborative legal AI platform with agentic workflows for lawyers. | https://legora.com/ |
+| 87 | <img src="assets/company-icons/spellbook.png" width="18" height="18" align="texttop" alt=""> Spellbook | Legal AI agent for contract drafting, redlining, and multi-document review. | https://spellbook.com/ |
+| 88 | Robin AI | Contract AI assistant for legal teams and contract review workflows. | https://www.robinai.com/ |
+| 89 | <img src="assets/company-icons/thomson-reuters.png" width="18" height="18" align="texttop" alt=""> Thomson Reuters | CoCounsel Legal, AI for legal research, drafting, review, and professional workflows. | https://legal.thomsonreuters.com/en/products/cocounsel-legal |
+| 90 | <img src="assets/company-icons/lexisnexis.png" width="18" height="18" align="texttop" alt=""> LexisNexis | Lexis+ with Protégé, legal AI for research, drafting, analysis, and agentic workflows. | https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page |
+| 91 | <img src="assets/company-icons/luminance.png" width="18" height="18" align="texttop" alt=""> Luminance | Legal AI agents for contract review, negotiation, and legal process automation. | https://www.luminance.com/ |
+| 92 | <img src="assets/company-icons/workday.ico" width="18" height="18" align="texttop" alt=""> Workday | Contracts Agent (formerly Evisort) for contract review, negotiation, and lifecycle management. | https://www.workday.com/en-us/ai-agents/finance/contracts.html |
+| 93 | <img src="assets/company-icons/ironclad.png" width="18" height="18" align="texttop" alt=""> Ironclad | AI-powered contract lifecycle management and legal workflow automation. | https://ironcladapp.com/ |
+| 94 | <img src="assets/company-icons/norm-ai.png" width="18" height="18" align="texttop" alt=""> Norm Ai | Legal and compliance AI agents that encode laws, policies, and regulatory judgment. | https://www.norm.ai/ |
+| 95 | <img src="assets/company-icons/eudia.png" width="18" height="18" align="texttop" alt=""> Eudia | Legal AI agents for research, review, analysis, and drafting against institutional standards. | https://www.eudia.com/platform/agents |
+| 96 | <img src="assets/company-icons/eve.png" width="18" height="18" align="texttop" alt=""> Eve | AI legal teammates for plaintiff case monitoring, records review, demand letters, and discovery. | https://www.eve.legal/use-cases/ai-agents-for-plaintiff-law |
 
 ## Software engineering, IT, and SRE agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 96 | <img src="assets/company-icons/cognition.png" width="18" height="18" align="texttop" alt=""> Cognition | Devin, an AI software engineer for coding, maintenance, migration, and incident tasks. | https://devin.ai/ |
-| 97 | <img src="assets/company-icons/factory.ico" width="18" height="18" align="texttop" alt=""> Factory | Droids, AI software-engineering agents for SDLC tasks. | https://factory.com/ |
-| 98 | <img src="assets/company-icons/cosine.png" width="18" height="18" align="texttop" alt=""> Cosine | AI coding agents powered by Lumen models for software engineering across CLI, desktop, and cloud. | https://cosine.sh/ |
-| 99 | <img src="assets/company-icons/cursor.png" width="18" height="18" align="texttop" alt=""> Cursor | Agentic coding environment for software development tasks. | https://cursor.com/ |
-| 100 | <img src="assets/company-icons/replit.png" width="18" height="18" align="texttop" alt=""> Replit | Replit Agent 4 for building and modifying software from natural-language requests. | https://replit.com/agent4 |
-| 101 | <img src="assets/company-icons/lovable.png" width="18" height="18" align="texttop" alt=""> Lovable | AI software builder that turns prompts into applications. | https://lovable.dev/ |
-| 102 | <img src="assets/company-icons/stackblitz.png" width="18" height="18" align="texttop" alt=""> StackBlitz | Bolt.new, an AI app-building agent in the browser. | https://bolt.new/ |
-| 103 | <img src="assets/company-icons/vercel.png" width="18" height="18" align="texttop" alt=""> Vercel | v0, an AI agent for building and iterating on full-stack apps, deployment, and pull requests. | https://v0.app/ |
-| 104 | <img src="assets/company-icons/github.png" width="18" height="18" align="texttop" alt=""> GitHub | Copilot coding agent for issue-to-PR software engineering work. | https://github.com/features/copilot |
-| 105 | <img src="assets/company-icons/coderabbit.png" width="18" height="18" align="texttop" alt=""> CodeRabbit | AI code review agent for pull requests, IDEs, and CLI workflows. | https://www.coderabbit.ai/ |
-| 106 | <img src="assets/company-icons/ciroos.png" width="18" height="18" align="texttop" alt=""> Ciroos | AI SRE teammate for incident investigation, anomaly analysis, and autonomous operations. | https://ciroos.ai/ |
-| 107 | <img src="assets/company-icons/resolve-ai.png" width="18" height="18" align="texttop" alt=""> Resolve AI | AI SRE for alert triage, root-cause analysis, and incident investigation. | https://resolve.ai/product/ai-sre |
-| 108 | <img src="assets/company-icons/augment-code.png" width="18" height="18" align="texttop" alt=""> Augment Code | Cloud coding agents for tickets, code reviews, security fixes, and incident investigation. | https://www.augmentcode.com/product/cloud-agents |
-| 109 | <img src="assets/company-icons/moveworks.png" width="18" height="18" align="texttop" alt=""> Moveworks | ServiceNow-owned AI agents for IT help desk requests and cross-system employee workflows. | https://www.moveworks.com/us/en/solutions/ai-help-desk |
-| 110 | OpenHands | Open-source software agents for issue resolution, code changes, CI repair, and maintenance. | https://www.openhands.dev/ |
-| 111 | Orbi | Open-source, self-hostable coding agent that takes labeled GitHub Issues through implementation, tests, a separate AI review, and merge. | https://orbi.build/ |
+| 97 | <img src="assets/company-icons/cognition.png" width="18" height="18" align="texttop" alt=""> Cognition | Devin, an AI software engineer for coding, maintenance, migration, and incident tasks. | https://devin.ai/ |
+| 98 | <img src="assets/company-icons/factory.ico" width="18" height="18" align="texttop" alt=""> Factory | Droids, AI software-engineering agents for SDLC tasks. | https://factory.com/ |
+| 99 | <img src="assets/company-icons/cosine.png" width="18" height="18" align="texttop" alt=""> Cosine | AI coding agents powered by Lumen models for software engineering across CLI, desktop, and cloud. | https://cosine.sh/ |
+| 100 | <img src="assets/company-icons/cursor.png" width="18" height="18" align="texttop" alt=""> Cursor | Agentic coding environment for software development tasks. | https://cursor.com/ |
+| 101 | <img src="assets/company-icons/replit.png" width="18" height="18" align="texttop" alt=""> Replit | Replit Agent 4 for building and modifying software from natural-language requests. | https://replit.com/agent4 |
+| 102 | <img src="assets/company-icons/lovable.png" width="18" height="18" align="texttop" alt=""> Lovable | AI software builder that turns prompts into applications. | https://lovable.dev/ |
+| 103 | <img src="assets/company-icons/stackblitz.png" width="18" height="18" align="texttop" alt=""> StackBlitz | Bolt.new, an AI app-building agent in the browser. | https://bolt.new/ |
+| 104 | <img src="assets/company-icons/vercel.png" width="18" height="18" align="texttop" alt=""> Vercel | v0, an AI agent for building and iterating on full-stack apps, deployment, and pull requests. | https://v0.app/ |
+| 105 | <img src="assets/company-icons/github.png" width="18" height="18" align="texttop" alt=""> GitHub | Copilot coding agent for issue-to-PR software engineering work. | https://github.com/features/copilot |
+| 106 | <img src="assets/company-icons/coderabbit.png" width="18" height="18" align="texttop" alt=""> CodeRabbit | AI code review agent for pull requests, IDEs, and CLI workflows. | https://www.coderabbit.ai/ |
+| 107 | <img src="assets/company-icons/ciroos.png" width="18" height="18" align="texttop" alt=""> Ciroos | AI SRE teammate for incident investigation, anomaly analysis, and autonomous operations. | https://ciroos.ai/ |
+| 108 | <img src="assets/company-icons/resolve-ai.png" width="18" height="18" align="texttop" alt=""> Resolve AI | AI SRE for alert triage, root-cause analysis, and incident investigation. | https://resolve.ai/product/ai-sre |
+| 109 | <img src="assets/company-icons/augment-code.png" width="18" height="18" align="texttop" alt=""> Augment Code | Cloud coding agents for tickets, code reviews, security fixes, and incident investigation. | https://www.augmentcode.com/product/cloud-agents |
+| 110 | <img src="assets/company-icons/moveworks.png" width="18" height="18" align="texttop" alt=""> Moveworks | ServiceNow-owned AI agents for IT help desk requests and cross-system employee workflows. | https://www.moveworks.com/us/en/solutions/ai-help-desk |
+| 111 | OpenHands | Open-source software agents for issue resolution, code changes, CI repair, and maintenance. | https://www.openhands.dev/ |
+| 112 | Orbi | Open-source, self-hostable coding agent that takes labeled GitHub Issues through implementation, tests, a separate AI review, and merge. | https://orbi.build/ |
 
 ## Security and SOC agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 112 | <img src="assets/company-icons/dropzone-ai.png" width="18" height="18" align="texttop" alt=""> Dropzone AI | AI SOC analyst for autonomous alert investigation and threat hunting. | https://www.dropzone.ai/ |
-| 113 | <img src="assets/company-icons/prophet-security.png" width="18" height="18" align="texttop" alt=""> Prophet Security | AI SOC analyst for security alert investigation and response. | https://www.prophetsecurity.ai/ai-soc-analyst |
-| 114 | <img src="assets/company-icons/torq.png" width="18" height="18" align="texttop" alt=""> Torq | Socrates, an agentic AI SOC analyst and orchestrator for SecOps workflows. | https://torq.io/socrates/ |
-| 115 | <img src="assets/company-icons/xbow.png" width="18" height="18" align="texttop" alt=""> XBOW | Autonomous AI penetration tester for offensive security work. | https://xbow.com/ |
-| 116 | <img src="assets/company-icons/exaforce.png" width="18" height="18" align="texttop" alt=""> Exaforce | Exabots, AI security agents for detection, alert triage, investigation, and response. | https://www.exaforce.com/exabots |
-| 117 | <img src="assets/company-icons/simbian.png" width="18" height="18" align="texttop" alt=""> Simbian | AI security agents for SOC investigations, threat hunting, and penetration testing. | https://simbian.ai/ |
+| 113 | <img src="assets/company-icons/dropzone-ai.png" width="18" height="18" align="texttop" alt=""> Dropzone AI | AI SOC analyst for autonomous alert investigation and threat hunting. | https://www.dropzone.ai/ |
+| 114 | <img src="assets/company-icons/prophet-security.png" width="18" height="18" align="texttop" alt=""> Prophet Security | AI SOC analyst for security alert investigation and response. | https://www.prophetsecurity.ai/ai-soc-analyst |
+| 115 | <img src="assets/company-icons/torq.png" width="18" height="18" align="texttop" alt=""> Torq | Socrates, an agentic AI SOC analyst and orchestrator for SecOps workflows. | https://torq.io/socrates/ |
+| 116 | <img src="assets/company-icons/xbow.png" width="18" height="18" align="texttop" alt=""> XBOW | Autonomous AI penetration tester for offensive security work. | https://xbow.com/ |
+| 117 | <img src="assets/company-icons/exaforce.png" width="18" height="18" align="texttop" alt=""> Exaforce | Exabots, AI security agents for detection, alert triage, investigation, and response. | https://www.exaforce.com/exabots |
+| 118 | <img src="assets/company-icons/simbian.png" width="18" height="18" align="texttop" alt=""> Simbian | AI security agents for SOC investigations, threat hunting, and penetration testing. | https://simbian.ai/ |
 
 ## Healthcare admin and clinical operations agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 118 | <img src="assets/company-icons/hippocratic-ai.png" width="18" height="18" align="texttop" alt=""> Hippocratic AI | Healthcare voice AI agents for non-diagnostic patient-facing workflows. | https://hippocraticai.com/ |
-| 119 | <img src="assets/company-icons/infinitus.svg" width="18" height="18" align="texttop" alt=""> Infinitus | Healthcare AI agents for patient, provider, and payer communications. | https://www.infinitus.ai/ |
-| 120 | <img src="assets/company-icons/hyro.png" width="18" height="18" align="texttop" alt=""> Hyro | Healthcare AI agents for call centers, scheduling, patient access, and routing. | https://www.hyro.ai/ |
-| 121 | <img src="assets/company-icons/tennr.png" width="18" height="18" align="texttop" alt=""> Tennr | Healthcare AI agents for document, referral, and back-office workflows. | https://www.tennr.com/ |
-| 122 | <img src="assets/company-icons/assort-health.png" width="18" height="18" align="texttop" alt=""> Assort Health | Healthcare AI agents for patient calls, scheduling, intake, referrals, and billing. | https://www.assorthealth.com/platform |
-| 123 | <img src="assets/company-icons/notable.png" width="18" height="18" align="texttop" alt=""> Notable | AI agent workforce for patient access, revenue cycle, and care operations. | https://www.notablehealth.com/ai-agent-workforce/overview |
+| 119 | <img src="assets/company-icons/hippocratic-ai.png" width="18" height="18" align="texttop" alt=""> Hippocratic AI | Healthcare voice AI agents for non-diagnostic patient-facing workflows. | https://hippocraticai.com/ |
+| 120 | <img src="assets/company-icons/infinitus.svg" width="18" height="18" align="texttop" alt=""> Infinitus | Healthcare AI agents for patient, provider, and payer communications. | https://www.infinitus.ai/ |
+| 121 | <img src="assets/company-icons/hyro.png" width="18" height="18" align="texttop" alt=""> Hyro | Healthcare AI agents for call centers, scheduling, patient access, and routing. | https://www.hyro.ai/ |
+| 122 | <img src="assets/company-icons/tennr.png" width="18" height="18" align="texttop" alt=""> Tennr | Healthcare AI agents for document, referral, and back-office workflows. | https://www.tennr.com/ |
+| 123 | <img src="assets/company-icons/assort-health.png" width="18" height="18" align="texttop" alt=""> Assort Health | Healthcare AI agents for patient calls, scheduling, intake, referrals, and billing. | https://www.assorthealth.com/platform |
+| 124 | <img src="assets/company-icons/notable.png" width="18" height="18" align="texttop" alt=""> Notable | AI agent workforce for patient access, revenue cycle, and care operations. | https://www.notablehealth.com/ai-agent-workforce/overview |
 
 ## Logistics and supply-chain agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 124 | <img src="assets/company-icons/augment.png" width="18" height="18" align="texttop" alt=""> Augment | Augie, an AI logistics teammate for freight operations from order entry through payment. | https://www.goaugment.com/ |
-| 125 | <img src="assets/company-icons/happyrobot.png" width="18" height="18" align="texttop" alt=""> HappyRobot | AI logistics workers for load booking, rate negotiation, shipment tracking, and documents. | https://www.happyrobot.ai/solutions/industries/logistics-providers |
-| 126 | <img src="assets/company-icons/raft.png" width="18" height="18" align="texttop" alt=""> Raft | AI agents for freight forwarding, customs preparation, shipment operations, and invoices. | https://raft.ai/ |
+| 125 | <img src="assets/company-icons/augment.png" width="18" height="18" align="texttop" alt=""> Augment | Augie, an AI logistics teammate for freight operations from order entry through payment. | https://www.goaugment.com/ |
+| 126 | <img src="assets/company-icons/happyrobot.png" width="18" height="18" align="texttop" alt=""> HappyRobot | AI logistics workers for load booking, rate negotiation, shipment tracking, and documents. | https://www.happyrobot.ai/solutions/industries/logistics-providers |
+| 127 | <img src="assets/company-icons/raft.png" width="18" height="18" align="texttop" alt=""> Raft | AI agents for freight forwarding, customs preparation, shipment operations, and invoices. | https://raft.ai/ |
 
 ## Real estate and property operations agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 127 | <img src="assets/company-icons/eliseai.png" width="18" height="18" align="texttop" alt=""> EliseAI | AI property operations agents for leasing, resident communications, maintenance, and collections. | https://eliseai.com/platform-overview |
-| 128 | <img src="assets/company-icons/funnel.png" width="18" height="18" align="texttop" alt=""> Funnel | Fenix, an AI teammate for leasing, resident requests, delinquency, and renewals. | https://funnelleasing.com/products |
+| 128 | <img src="assets/company-icons/eliseai.png" width="18" height="18" align="texttop" alt=""> EliseAI | AI property operations agents for leasing, resident communications, maintenance, and collections. | https://eliseai.com/platform-overview |
+| 129 | <img src="assets/company-icons/funnel.png" width="18" height="18" align="texttop" alt=""> Funnel | Fenix, an AI teammate for leasing, resident requests, delinquency, and renewals. | https://funnelleasing.com/products |
 
 ## Insurance operations agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 129 | <img src="assets/company-icons/furtherai.png" width="18" height="18" align="texttop" alt=""> FurtherAI | AI insurance teammates for underwriting review, policy comparison, audits, and claims workflows. | https://www.furtherai.com/ |
-| 130 | <img src="assets/company-icons/liberate.png" width="18" height="18" align="texttop" alt=""> Liberate | Insurance AI agents for claims intake, policy servicing, sales, and customer communications. | https://www.liberate.ai/platform |
-| 131 | <img src="assets/company-icons/sixfold.png" width="18" height="18" align="texttop" alt=""> Sixfold | AI underwriting agents for submission review, risk assessment, and case recommendations. | https://www.sixfold.ai/ |
+| 130 | <img src="assets/company-icons/furtherai.png" width="18" height="18" align="texttop" alt=""> FurtherAI | AI insurance teammates for underwriting review, policy comparison, audits, and claims workflows. | https://www.furtherai.com/ |
+| 131 | <img src="assets/company-icons/liberate.png" width="18" height="18" align="texttop" alt=""> Liberate | Insurance AI agents for claims intake, policy servicing, sales, and customer communications. | https://www.liberate.ai/platform |
+| 132 | <img src="assets/company-icons/sixfold.png" width="18" height="18" align="texttop" alt=""> Sixfold | AI underwriting agents for submission review, risk assessment, and case recommendations. | https://www.sixfold.ai/ |
 
 ## Procurement and supplier operations agents
 
 | # | Company | AI employee angle | Link |
 |---:|---|---|---|
-| 132 | <img src="assets/company-icons/omnea.png" width="18" height="18" align="texttop" alt=""> Omnea | Procurement AI agents for intake, reviews, approvals, supplier risk, and purchasing workflows. | https://www.omnea.co/ |
-| 133 | <img src="assets/company-icons/pactum.png" width="18" height="18" align="texttop" alt=""> Pactum | Digital procurement workers for purchase intake, policy checks, sourcing, and supplier negotiations. | https://pactum.com/indirect-procurement |
-| 134 | <img src="assets/company-icons/zip.png" width="18" height="18" align="texttop" alt=""> Zip | AI procurement agents for purchase requests, approvals, vendor coordination, and contracts. | https://zip.com/capabilities/superagents |
+| 133 | <img src="assets/company-icons/omnea.png" width="18" height="18" align="texttop" alt=""> Omnea | Procurement AI agents for intake, reviews, approvals, supplier risk, and purchasing workflows. | https://www.omnea.co/ |
+| 134 | <img src="assets/company-icons/pactum.png" width="18" height="18" align="texttop" alt=""> Pactum | Digital procurement workers for purchase intake, policy checks, sourcing, and supplier negotiations. | https://pactum.com/indirect-procurement |
+| 135 | <img src="assets/company-icons/zip.png" width="18" height="18" align="texttop" alt=""> Zip | AI procurement agents for purchase requests, approvals, vendor coordination, and contracts. | https://zip.com/capabilities/superagents |
 
 <!-- LISTING:END -->
 
