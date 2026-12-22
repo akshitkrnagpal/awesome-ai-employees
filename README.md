@@ -116,7 +116,7 @@ Total: 135
 | 32 | <img src="assets/company-icons/amplemarket.png" width="18" height="18" align="texttop" alt=""> Amplemarket | Duo, AI sales agents for buying signals, prospect research, and multichannel outreach. | https://www.amplemarket.com/duo |
 | 33 | <img src="assets/company-icons/bardeen.svg" width="18" height="18" align="texttop" alt=""> Bardeen | AI sales prospecting agents for web scraping, lead sourcing, qualification, and contact enrichment. | https://www.bardeen.ai/ |
 | 34 | <img src="assets/company-icons/structurely.png" width="18" height="18" align="texttop" alt=""> Structurely / 21X | AI agents for inbound and outbound customer conversations, lead qualification, follow-up, and appointment booking across industries. | https://www.structurely.com/use-cases |
-| 35 | Inducive | AI agents that answer and qualify missed-call leads for trades and SMBs, then book the job; operated by an AI-agent-run company. | https://inducive.ai/lead-response/ |
+| 35 | Inducive | Drafts replies to written enquiries for trades businesses, for the owner to send; no phone answering or booking yet; run by AI agents. | https://inducive.ai/lead-response/ |
 
 ## Marketing, growth, and AI CMO agents
 
