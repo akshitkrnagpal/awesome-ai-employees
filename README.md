@@ -96,7 +96,7 @@ Total: 135
 | 17 | <img src="assets/company-icons/openanalyst.png" width="18" height="18" align="texttop" alt=""> OpenAnalyst | Enterprise AI workforce platform for governed workflows across sales, service, finance, marketing, and operations. | https://www.openanalyst.com/ |
 | 18 | 5dive | Open-source, self-hosted AI employees: Claude Code, Codex and other agents work as one team on a shared task board on your own server. | https://5dive.ai |
 | 19 | Zero Human | Operating system for running a company with AI employees: build agent teams or clone proven ones, with humans in command. | https://zerohuman.com/ |
-| 20 | WAR ROOM | AI VP routes the CEO's orders to nine AI departments, with a CEO approval queue; pre-launch, waitlist access. | https://getwarroom.vercel.app/ |
+| 20 | WAR ROOM | AI VP routes the CEO's orders to nine AI departments, with a CEO approval queue for high-risk actions. | https://getwarroom.vercel.app/ |
 
 ## Sales, SDR, and revenue agents
 
