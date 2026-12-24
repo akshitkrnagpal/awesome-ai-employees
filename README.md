@@ -157,6 +157,7 @@ Total: 134
 | 63 | <img src="assets/company-icons/workforce-wave.ico" width="18" height="18" align="texttop" alt=""> Workforce Wave | AI voice receptionist that answers inbound calls 24/7, books appointments, and captures leads for small and mid-sized businesses. | https://www.workforcewave.com/ |
 | 64 | <img src="assets/company-icons/crescendo.png" width="18" height="18" align="texttop" alt=""> Crescendo | Concierge, an AI resolution agent for customer service across voice and digital channels. | https://www.crescendo.ai/agents/concierge |
 | 65 | <img src="assets/company-icons/dixa.png" width="18" height="18" align="texttop" alt=""> Dixa | Mim, an AI customer service agent for orders, refunds, returns, and support workflows. | https://www.dixa.com/ai-agent |
+| 66 | Chargezen Concierge | Self-serve omnichannel AI customer support and voice agents (inbound/outbound phone in 25 languages, chat, SMS, WhatsApp, email, unified team inbox, and computer-use digital employees) on published pass-through credits with $0 per-seat fees. | https://chargezen.com/concierge |
 
 ## Recruiting and HR agents
 
